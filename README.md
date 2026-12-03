@@ -1,3 +1,3 @@
-# Dependencies;
-Resurfaced
-B9PS
+**Dependencies**;
+- Resurfaced
+- B9PS
